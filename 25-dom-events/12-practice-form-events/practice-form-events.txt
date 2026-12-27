@@ -1,0 +1,21 @@
+Practice With Form Events & PreventDefault
+------------------------------------------
+- The property ".value" of an HTML element <input>
+    - Returns the submitted value
+
+        input.value;
+
+
+- The method "document.createElement()"
+    - Creates a new HTML element
+        - Based on the HTML tag name passed as an argument value
+
+        document.createElement(<tag_name>);
+
+
+- The method ".append()"
+    - Chained to a parent HTML element
+        - Appends a HTML element that is passed as an argument value
+        - As a child of the selected parent element
+
+        <parent_element>.append(<child_element>);
