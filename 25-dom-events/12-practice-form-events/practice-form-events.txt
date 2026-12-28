@@ -1,6 +1,6 @@
 Practice With Form Events & PreventDefault
 ------------------------------------------
-- The property ".value" of an HTML element <input>
+- The property ".value" of the HTML element <input>
     - Returns the submitted value
 
         input.value;
